@@ -1,0 +1,11 @@
+version: '3.8'
+
+services:
+  myblog:
+    image: herilanja/myblog:latest
+    build: .
+    ports:
+      - "8080:80"
+    volumes:
+      - .:/usr/local/apache2/htdocs
+    container_name: myblog
